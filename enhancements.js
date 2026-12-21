@@ -216,7 +216,7 @@
   }
 
   function showContactEmail(){
-    document.querySelectorAll("[data-sm-contact-email]").forEach(link=>{
+    document.querySelectorAll('[data-sm-contact-email],a[href^="mailto:mfd@sarthiwm.in"],a[href^="/cdn-cgi/l/email-protection"]').forEach(link=>{
       link.href="mailto:"+supportEmail;
       link.textContent=supportEmail;
     });
