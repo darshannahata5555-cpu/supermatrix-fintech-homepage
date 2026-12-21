@@ -3,17 +3,17 @@
     const stylesheet=document.createElement("link");stylesheet.rel="stylesheet";stylesheet.href="./enhancements.css?v=21";document.head.appendChild(stylesheet);
   }
   if (!document.querySelector('script[src*="enhancements.js"]')) {
-    const enhancementScript=document.createElement("script");enhancementScript.src="./enhancements.js?v=11";enhancementScript.async=false;document.head.appendChild(enhancementScript);
+    const enhancementScript=document.createElement("script");enhancementScript.src="./enhancements.js?v=12";enhancementScript.async=false;document.head.appendChild(enhancementScript);
   }
   if (!document.querySelector('script[src$="site-config.js"]')) {
     const configScript=document.createElement("script");
     configScript.src="./site-config.js";
     document.head.appendChild(configScript);
   }
-  const CONTACT_PHONE_DISPLAY = "022-26528671 / 72";
-  const CONTACT_PHONE_LINK = "02226528671";
-  const CONTACT_EMAIL = "support@supermatrix.in";
-  const WHATSAPP_NUMBER = "918097147744";
+  const CONTACT_PHONE_DISPLAY = "7304153772";
+  const CONTACT_PHONE_LINK = "7304153772";
+  const CONTACT_EMAIL = "mfd@sarthiwm.in";
+  const WHATSAPP_NUMBER = "917304153772";
   const WHATSAPP_LINK = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent("Hello SuperMatrix, I would like assistance.")}`;
   const DISCLAIMER = "General information only. Mutual Fund investments are subject to market risks.";
   const NO_SEPARATE_FEE = "SuperMatrix does not charge investors a separate fee for mutual fund distribution. For Regular Plan schemes, SuperMatrix receives commission from Asset Management Companies (AMCs). Scheme-level costs such as the Total Expense Ratio and any applicable exit load may still apply.";
@@ -24,7 +24,7 @@
     { id:"about", keys:["what is supermatrix","about supermatrix","who are you","company"], answer:"SuperMatrix is the technology-driven wealth management platform of the Sarthi Group, operated by Sarthi Financial Services Private Limited (CIN: U67190DL2009PTC187401), an AMFI-Registered Mutual Fund Distributor. We help you invest in mutual funds, PMS, and other financial solutions through a simple, technology-driven, goal-based experience.", link:["Learn about SuperMatrix","about.html"] },
     { id:"regulated", keys:["regulated","regulation","amfi","sebi registered","is supermatrix safe"], answer:"SuperMatrix is the wealth management platform of Sarthi Financial Services Private Limited, an AMFI-Registered Mutual Fund Distributor. Mutual fund distribution is undertaken in accordance with applicable SEBI and AMFI regulations.", link:["Read more about us","about.html"] },
     { id:"founder", keys:["founder","deepak sharma","leadership","managing director","sarthi group"], answer:"Sarthi Group was founded in 2009 by Mr. Deepak Sharma, B.Com (H), CWA. He has almost 30 years of financial-services experience across capital markets, corporate finance, investment banking, private equity raising, business modelling, and investment management.", link:["View company information","about.html"] },
-    { id:"start", keys:["start investing","how to invest","getting started","onboarding","register","registration"], answer:"Register on our website or app, complete your KYC, link your bank account, and choose a fund or goal to invest in. Once your KYC is verified, you can start investing within minutes.", link:["Start Investing","https://app.supermatrix.in/"], suggestions:["What documents do I need?","What is KYC?","Direct vs Regular Plans","Use financial calculators"] },
+    { id:"start", keys:["start investing","how to invest","getting started","onboarding","register","registration"], answer:"Register on our website or app, complete your KYC, link your bank account, and choose a fund or goal to invest in. Once your KYC is verified, you can start investing within minutes.", link:["Login/Register","https://app.supermatrix.in/"], suggestions:["What documents do I need?","What is KYC?","Direct vs Regular Plans","Use financial calculators"] },
     { id:"kyc", keys:["kyc","know your customer","identity verification"], answer:"KYC (Know Your Customer) is a mandatory SEBI requirement that verifies your identity before you invest in mutual funds. It typically involves your PAN, address proof, and a photo or video verification, and needs to be completed only once across the industry." },
     { id:"documents", keys:["documents","pan card","address proof","cancelled cheque","bank statement"], answer:"Your PAN card, an address proof (such as Aadhaar or passport), a cancelled cheque or bank statement for your bank details, and a passport-size photograph. Most of this can be completed digitally during onboarding." },
     { id:"age", keys:["minimum age","age to invest","minor invest","under 18"], answer:"You must be 18 or older to invest independently. A parent or legal guardian may invest on behalf of a minor." },

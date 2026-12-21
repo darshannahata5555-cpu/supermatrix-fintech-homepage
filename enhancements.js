@@ -2,7 +2,7 @@
   const path=(location.pathname.split("/").pop()||"index.html").toLowerCase();
   const isHome=path===""||path==="index.html"||path==="supermatrix home.dc.html";
   const investmentAppUrl="https://app.supermatrix.in/";
-  const whatsappNumber="918097147744";
+  const whatsappNumber="917304153772";
   const whatsappIcon='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 3.5A11.8 11.8 0 0 0 12.1 0C5.6 0 .3 5.3.3 11.8c0 2.1.6 4.1 1.6 5.9L0 24l6.5-1.7a11.8 11.8 0 0 0 5.6 1.4h.1c6.5 0 11.8-5.3 11.8-11.8 0-3.2-1.2-6.1-3.5-8.4ZM12.2 21.7h-.1c-1.8 0-3.5-.5-5-1.4l-.4-.2-3.9 1 1-3.8-.2-.4a9.8 9.8 0 1 1 8.6 4.8Zm5.4-7.3c-.3-.1-1.7-.8-2-.9-.3-.1-.5-.1-.7.2-.2.3-.8.9-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.5-1.6a9.2 9.2 0 0 1-1.7-2.1c-.2-.3 0-.5.1-.6l.5-.5.3-.5c.1-.2 0-.4 0-.5-.1-.1-.7-1.6-.9-2.2-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.7-.7 1.9-1.4.2-.7.2-1.3.2-1.4-.1-.2-.3-.3-.6-.4Z"/></svg>';
   const whatsappUrl=message=>`https://wa.me/${whatsappNumber}?text=${encodeURIComponent(message)}`;
 
@@ -26,7 +26,7 @@
   addMeta("twitter:card","summary_large_image");
   if(isHome&&!document.head.querySelector('script[data-sm-structured-data]')){
     const structuredData=document.createElement("script");structuredData.type="application/ld+json";structuredData.dataset.smStructuredData="true";
-    structuredData.textContent=JSON.stringify({"@context":"https://schema.org","@graph":[{"@type":"FinancialService","@id":"https://supermatrix.in/#organization","name":"SuperMatrix","alternateName":"SuperMatrix — An Initiative of Sarthi Group","url":"https://supermatrix.in/","logo":"https://supermatrix.in/assets/supermatrix-logo.svg","description":"AMFI-registered Mutual Fund Distributor offering mutual fund and goal-based investment solutions.","telephone":"+91-22-2652-8671","email":"support@supermatrix.in","identifier":{"@type":"PropertyValue","propertyID":"AMFI ARN","value":"ARN-72348"},"address":{"@type":"PostalAddress","streetAddress":"401, 4th Floor, Manek Plaza, 167 Vidya Nagari Marg, Kalina, Santacruz East","addressLocality":"Mumbai","postalCode":"400098","addressRegion":"Maharashtra","addressCountry":"IN"}},{"@type":"WebSite","@id":"https://supermatrix.in/#website","url":"https://supermatrix.in/","name":"SuperMatrix","publisher":{"@id":"https://supermatrix.in/#organization"},"inLanguage":"en-IN"}]});
+    structuredData.textContent=JSON.stringify({"@context":"https://schema.org","@graph":[{"@type":"FinancialService","@id":"https://supermatrix.in/#organization","name":"SuperMatrix","alternateName":"SuperMatrix — An Initiative of Sarthi Group","url":"https://supermatrix.in/","logo":"https://supermatrix.in/assets/supermatrix-logo.svg","description":"AMFI-registered Mutual Fund Distributor offering mutual fund and goal-based investment solutions.","telephone":"+91 7304153772","email":"mfd@sarthiwm.in","identifier":{"@type":"PropertyValue","propertyID":"AMFI ARN","value":"ARN-72348"},"address":{"@type":"PostalAddress","streetAddress":"401, 4th Floor, Manek Plaza, 167 Vidya Nagari Marg, Kalina, Santacruz East","addressLocality":"Mumbai","postalCode":"400098","addressRegion":"Maharashtra","addressCountry":"IN"}},{"@type":"WebSite","@id":"https://supermatrix.in/#website","url":"https://supermatrix.in/","name":"SuperMatrix","publisher":{"@id":"https://supermatrix.in/#organization"},"inLanguage":"en-IN"}]});
     document.head.appendChild(structuredData);
   }
 
@@ -97,7 +97,7 @@
     }
     const title=document.querySelector("#top h1");if(title)title.innerHTML='Making Mutual Fund Investing <span style="color:#0E4FA1">Simple</span>';
     const intro=document.querySelector("#top h1 + p");if(intro)intro.textContent="Explore mutual fund solutions, start your SIPs, and build wealth through disciplined investing.";
-    const primary=document.querySelector("#top .primary-cta");if(primary){primary.href=investmentAppUrl;const text=[...primary.childNodes].find(n=>n.nodeType===3&&n.textContent.trim());if(text)text.textContent="Start Investing "}
+    const primary=document.querySelector("#top .primary-cta");if(primary){primary.href=investmentAppUrl;const text=[...primary.childNodes].find(n=>n.nodeType===3&&n.textContent.trim());if(text)text.textContent="Login/Register "}
     const knowledge=document.getElementById("knowledge");
     const knowledgeLinks=knowledge?[...knowledge.querySelectorAll('a[href="#"]')]:[];
     const destinations=["knowledge.html","knowledge.html#elss-ppf-nps-understanding-your-tax-saving-investment-options","knowledge.html#how-to-build-a-goal-based-investment-plan-for-your-home-education-retirement","faq.html"];
@@ -137,7 +137,7 @@
     if(!footer||footer.dataset.smCanonical)return;
     footer.dataset.smCanonical="true";footer.className="site-footer sm-canonical-footer";
     footer.innerHTML=`<div class="sm-footer-inner"><div class="sm-footer-grid">
-      <section class="sm-footer-brand-column"><a class="sm-footer-brand" href="index.html" aria-label="SuperMatrix home"><span class="sm-footer-logo-mark"><img src="./assets/supermatrix-logo.svg" alt=""></span><span class="sm-footer-logo-copy"><strong>SuperMatrix</strong><small>An Initiative of Sarthi Group</small></span></a><p>AMFI Registered Mutual Fund Distributor.</p><address><strong>Mumbai Office</strong><span>401, 4th Floor, Manek Plaza, 167 Vidya Nagari Marg,<br>Kalina, Santacruz (East), Mumbai – 400098</span><span><a href="tel:02226528671">022-2652-8671 / 72</a> · <a href="mailto:support@supermatrix.in">support@supermatrix.in</a></span></address><div class="sm-footer-icons"><a href="${whatsappUrl("Hello SuperMatrix, I would like assistance.")}" target="_blank" rel="noopener" aria-label="Chat with SuperMatrix on WhatsApp">${whatsappIcon}</a><a href="https://www.google.com/maps/search/?api=1&amp;query=Manek+Plaza+Kalina+Santacruz+East+Mumbai" target="_blank" rel="noopener" aria-label="View Mumbai office on map"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 10c0 6-9 12-9 12s-9-6-9-12a9 9 0 0 1 18 0Z"/><circle cx="12" cy="10" r="3"/></svg></a></div></section>
+      <section class="sm-footer-brand-column"><a class="sm-footer-brand" href="index.html" aria-label="SuperMatrix home"><span class="sm-footer-logo-mark"><img src="./assets/supermatrix-logo.svg" alt=""></span><span class="sm-footer-logo-copy"><strong>SuperMatrix</strong><small>An Initiative of Sarthi Group</small></span></a><p>AMFI Registered Mutual Fund Distributor.</p><address><strong>Mumbai Office</strong><span>401, 4th Floor, Manek Plaza, 167 Vidya Nagari Marg,<br>Kalina, Santacruz (East), Mumbai – 400098</span><span><a href="${whatsappUrl("Hello SuperMatrix, I would like assistance.")}" target="_blank" rel="noopener">WhatsApp: 7304153772</a> · <a href="mailto:mfd@sarthiwm.in">mfd@sarthiwm.in</a></span></address><div class="sm-footer-icons"><a href="${whatsappUrl("Hello SuperMatrix, I would like assistance.")}" target="_blank" rel="noopener" aria-label="Chat with SuperMatrix on WhatsApp">${whatsappIcon}</a><a href="https://www.google.com/maps/search/?api=1&amp;query=Manek+Plaza+Kalina+Santacruz+East+Mumbai" target="_blank" rel="noopener" aria-label="View Mumbai office on map"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 10c0 6-9 12-9 12s-9-6-9-12a9 9 0 0 1 18 0Z"/><circle cx="12" cy="10" r="3"/></svg></a></div></section>
       <section><h3>Solutions</h3><nav><a href="product.html?product=mutual-funds">Mutual Funds</a><a href="product.html?product=sip">SIP Investments</a><a href="product.html?product=elss">ELSS (Tax Saving)</a><a href="product.html?product=swp">Lumpsum &amp; SWP</a><a href="product.html?product=goal-planning">Goal-Based Investing</a><a href="product.html?product=pms-equity">PMS Portfolios</a></nav></section>
       <section><h3>Tools &amp; Learning</h3><nav><a href="calculators.html?calculator=sip">SIP Calculator</a><a href="calculators.html?calculator=lumpsum">Lumpsum Calculator</a><a href="calculators.html?calculator=retirement">Retirement Planner</a><a href="calculators.html?calculator=goal">Dream Home Planner</a><a href="knowledge.html">Investor Education</a><a href="faq.html">FAQs</a></nav></section>
       <section><h3>Company &amp; Support</h3><nav><a href="about.html">About Us &amp; Leadership</a><a href="faq.html">Frequently Asked Questions</a><a href="kyc.html">KYC Information</a><a href="./assets/documents/SuperMatrix-AMFI-Registration-Certificate.pdf" download="SuperMatrix-AMFI-Registration-Certificate.pdf">Download Documents</a><a href="grievance.html">Grievance Redressal</a></nav></section>
@@ -150,25 +150,27 @@
   }
 
   function enhanceWhatsAppContacts(){
-    const contactLabels=/contact|start this sip|book a free call|talk to|ask a query|discuss your plan|send a query|request assistance|email support|ask for assistance|register|login/i;
+    const contactLabels=/contact|chat on whatsapp|start this sip|book a free call|talk to|ask a query|discuss your plan|send a query|request assistance|email support|ask for assistance/i;
     document.querySelectorAll('a[href="#contact"],a[href="index.html#contact"],a[href$="/index.html#contact"],a.nav-cta[href^="mailto:"],a.button[href^="mailto:"]').forEach(link=>{
       if(!contactLabels.test(link.textContent.trim()))return;
       const originalLabel=link.textContent.trim();
       const label=/^email support$/i.test(originalLabel)?"WhatsApp support":originalLabel;
       if(label!==originalLabel)link.textContent=label;
       link.href=whatsappUrl(`Hello SuperMatrix, I am contacting you from the website regarding: ${label}.`);
-      link.target="_blank";link.rel="noopener";link.setAttribute("aria-label",`${label} on WhatsApp`);
+      link.target="_blank";link.rel="noopener";link.setAttribute("aria-label",/whatsapp/i.test(label)?label:`${label} on WhatsApp`);
       if(link.matches('.nav-cta,.button,.primary-cta')&&!link.classList.contains("sm-whatsapp-cta")){link.classList.add("sm-whatsapp-cta");link.insertAdjacentHTML("afterbegin",whatsappIcon)}
     });
   }
 
   function routeInvestmentLinks(){
     document.querySelectorAll("a").forEach(link=>{
-      if(link.textContent.trim().toLowerCase()!=="start investing")return;
+      if(!/^(start investing|login\/register)$/i.test(link.textContent.trim()))return;
+      const text=[...link.childNodes].find(node=>node.nodeType===3&&node.textContent.trim());
+      if(text)text.textContent="Login/Register ";
       link.href=investmentAppUrl;
       link.removeAttribute("target");
       link.removeAttribute("rel");
-      link.setAttribute("aria-label","Start investing on the SuperMatrix app");
+      link.setAttribute("aria-label","Login or register on the SuperMatrix app");
     });
   }
 
@@ -208,7 +210,7 @@
   function addStructuredData(){
     if(document.querySelector('script[data-sm-schema]'))return;
     const script=document.createElement("script");script.type="application/ld+json";script.dataset.smSchema="";
-    script.textContent=JSON.stringify({"@context":"https://schema.org","@type":"Organization","name":"SuperMatrix","description":"The technology-driven wealth management platform of the Sarthi Group, operated by Sarthi Financial Services Private Limited, an AMFI-Registered Mutual Fund Distributor.","url":location.origin+location.pathname.replace(/[^/]*$/,""),"logo":new URL("./assets/supermatrix-logo.svg",location.href).href,"email":"support@supermatrix.in","telephone":"+91-22-26528671"});
+    script.textContent=JSON.stringify({"@context":"https://schema.org","@type":"Organization","name":"SuperMatrix","description":"The technology-driven wealth management platform of the Sarthi Group, operated by Sarthi Financial Services Private Limited, an AMFI-Registered Mutual Fund Distributor.","url":location.origin+location.pathname.replace(/[^/]*$/,""),"logo":new URL("./assets/supermatrix-logo.svg",location.href).href,"email":"mfd@sarthiwm.in","telephone":"+91 7304153772"});
     document.head.appendChild(script);
   }
 

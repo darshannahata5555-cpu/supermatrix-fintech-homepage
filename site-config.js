@@ -22,7 +22,7 @@
       a.href="mailto:"+c.supportEmail;
       a.textContent=c.supportEmail;
     });
-    if(c.supportPhoneLink) document.querySelectorAll('a[href="tel:02226528671"]').forEach(a=>{
+    if(c.supportPhoneLink) document.querySelectorAll('a[href="tel:+917304153772"]').forEach(a=>{
       a.href="tel:"+c.supportPhoneLink;
       if(c.supportPhone) a.textContent=c.supportPhone;
     });
