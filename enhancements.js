@@ -98,7 +98,7 @@
     }
     const title=document.querySelector("#top h1");if(title)title.innerHTML='Making Mutual Fund Investing <span style="color:#0E4FA1">Simple</span>';
     const intro=document.querySelector("#top h1 + p");if(intro)intro.textContent="Explore mutual fund solutions, start your SIPs, and build wealth through disciplined investing.";
-    const primary=document.querySelector("#top .primary-cta");if(primary){primary.href=investmentAppUrl;const text=[...primary.childNodes].find(n=>n.nodeType===3&&n.textContent.trim());if(text)text.textContent="Login/Register "}
+    const primary=document.querySelector("#top .primary-cta");if(primary){primary.href=investmentAppUrl;const text=[...primary.childNodes].find(n=>n.nodeType===3&&n.textContent.trim());if(text)text.textContent="Start Investing "}
     const knowledge=document.getElementById("knowledge");
     const knowledgeLinks=knowledge?[...knowledge.querySelectorAll('a[href="#"]')]:[];
     const destinations=["knowledge.html","knowledge.html#elss-ppf-nps-understanding-your-tax-saving-investment-options","knowledge.html#how-to-build-a-goal-based-investment-plan-for-your-home-education-retirement","faq.html"];
@@ -166,12 +166,13 @@
   function routeInvestmentLinks(){
     document.querySelectorAll("a").forEach(link=>{
       if(!/^(start investing|login\/register)$/i.test(link.textContent.trim()))return;
+      const isHero=link.matches("#top .primary-cta");
       const text=[...link.childNodes].find(node=>node.nodeType===3&&node.textContent.trim());
-      if(text)text.textContent="Login/Register ";
+      if(text)text.textContent=isHero?"Start Investing ":"Login/Register ";
       link.href=investmentAppUrl;
       link.removeAttribute("target");
       link.removeAttribute("rel");
-      link.setAttribute("aria-label","Login or register on the SuperMatrix app");
+      link.setAttribute("aria-label",isHero?"Start investing on the SuperMatrix app":"Login or register on the SuperMatrix app");
     });
   }
 
